@@ -35,7 +35,7 @@ dev_dependencies:
   coverage: ^1.16.2
   dart_test_tools: ^8.4.2
   freezed: ^4.0.3
-  http: ^1.6.0
+  http: ^1.7.0
   json_serializable: ^6.15.2
   mocktail: ^1.0.5
   riverpod_generator: ^4.0.10
